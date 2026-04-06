@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #eef2f3, #ffffff);
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #1e294e,
+    #0a0f14,
+    #1c75b1
+  );
+}
+
+section, header, footer {
+  background: white;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease; 
+}
+
+section:hover {
+  background-color: #e3f2fd; 
+  transform: scale(1.02);
+}
+
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
